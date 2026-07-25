@@ -1,0 +1,27 @@
+2026-07-16 19:21:41,215 | INFO     | crop_api | Loaded model 'random_forest' from ./models
+2026-07-16 19:22:07,786 | INFO     | crop_api | Loaded model 'random_forest' from ./models
+2026-07-16 19:22:07,834 | INFO     | crop_api | Database tables ensured.
+2026-07-16 19:22:07,834 | INFO     | crop_api | ML model 'random_forest' ready for inference.
+2026-07-16 19:22:30,272 | INFO     | crop_api | Loaded model 'random_forest' from ./models
+2026-07-16 19:22:30,309 | INFO     | crop_api | Database tables ensured.
+2026-07-16 19:22:30,309 | INFO     | crop_api | ML model 'random_forest' ready for inference.
+2026-07-16 19:22:30,310 | INFO     | crop_api | Shutting down Crop Recommendation API.
+2026-07-16 19:25:30,729 | INFO     | crop_api | Loaded model 'random_forest' from ./models
+2026-07-16 19:25:30,764 | INFO     | crop_api | Database tables ensured.
+2026-07-16 19:25:30,764 | INFO     | crop_api | ML model 'random_forest' ready for inference.
+2026-07-16 19:30:51,359 | INFO     | crop_api | Shutting down Crop Recommendation API.
+2026-07-16 19:30:53,058 | INFO     | crop_api | Loaded model 'random_forest' from ./models
+2026-07-16 19:30:53,093 | INFO     | crop_api | Database tables ensured.
+2026-07-16 19:30:53,094 | INFO     | crop_api | ML model 'random_forest' ready for inference.
+2026-07-16 19:35:38,083 | INFO     | crop_api | Shutting down Crop Recommendation API.
+2026-07-16 19:35:39,758 | INFO     | crop_api | Loaded model 'random_forest' from ./models
+2026-07-16 19:35:39,794 | INFO     | crop_api | Database tables ensured.
+2026-07-16 19:35:39,794 | INFO     | crop_api | ML model 'random_forest' ready for inference.
+2026-07-16 19:35:45,111 | INFO     | crop_api | Shutting down Crop Recommendation API.
+2026-07-16 19:35:46,650 | INFO     | crop_api | Loaded model 'random_forest' from ./models
+2026-07-16 19:35:46,683 | INFO     | crop_api | Database tables ensured.
+2026-07-16 19:35:46,683 | INFO     | crop_api | ML model 'random_forest' ready for inference.
+2026-07-16 19:35:52,504 | INFO     | crop_api | Shutting down Crop Recommendation API.
+2026-07-16 19:35:53,990 | INFO     | crop_api | Loaded model 'random_forest' from ./models
+2026-07-16 19:35:54,021 | INFO     | crop_api | Database tables ensured.
+2026-07-16 19:35:54,021 | INFO     | crop_api | ML model 'random_forest' ready for inference.
