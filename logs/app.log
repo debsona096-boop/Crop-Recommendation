@@ -1,0 +1,1 @@
+2026-07-16 19:21:22,908 | WARNING  | crop_api | Model artifacts not found in ./models. Run `python app/ml/train.py` first.
