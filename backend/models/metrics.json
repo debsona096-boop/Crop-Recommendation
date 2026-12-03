@@ -45,7 +45,7 @@
       "f1_score": 0.9006047797042419,
       "cv_mean_accuracy": 0.8818181818181818,
       "cv_std_accuracy": 0.017475632385488295,
-      "train_time_seconds": 0.008
+      "train_time_seconds": 0.015
     },
     "random_forest": {
       "accuracy": 0.9522727272727273,
@@ -54,7 +54,7 @@
       "f1_score": 0.9519583866502993,
       "cv_mean_accuracy": 0.94375,
       "cv_std_accuracy": 0.0048876848108196655,
-      "train_time_seconds": 0.447
+      "train_time_seconds": 0.394
     },
     "svm": {
       "accuracy": 0.95,
@@ -63,7 +63,7 @@
       "f1_score": 0.9496134937778967,
       "cv_mean_accuracy": 0.95,
       "cv_std_accuracy": 0.012525799821050333,
-      "train_time_seconds": 0.298
+      "train_time_seconds": 0.363
     },
     "xgboost": {
       "accuracy": 0.9340909090909091,
@@ -72,7 +72,7 @@
       "f1_score": 0.9339978485357177,
       "cv_mean_accuracy": 0.9335227272727273,
       "cv_std_accuracy": 0.006626081698687852,
-      "train_time_seconds": 1.786
+      "train_time_seconds": 1.386
     }
   },
   "feature_importance": {
